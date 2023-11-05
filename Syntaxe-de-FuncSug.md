@@ -1,2 +1,2 @@
-Welcome to the funcSug wiki!
+:= affectation de variable
 
