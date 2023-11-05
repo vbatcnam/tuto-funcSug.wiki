@@ -1,1 +1,1 @@
-test
+:= affectation de variable
