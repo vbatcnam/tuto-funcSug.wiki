@@ -1,0 +1,5 @@
+displayNewMessage(monMessage)
+
+Exemple:
+
+displayNewMessage("Couou")

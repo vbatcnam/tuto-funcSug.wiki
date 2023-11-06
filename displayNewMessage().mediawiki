@@ -1,2 +1,0 @@
-Afficher un message à l'écran
-displayNewMessage(monMessage)
