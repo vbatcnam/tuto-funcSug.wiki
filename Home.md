@@ -1,0 +1,20 @@
+Bienvenue dans le wiki de FuncSug pour en connaitre la syntaxe !
+
+La syntaxe de FuncSug est proche de celle de Python à quelques différences près : 
+
+* déclaration de variable : `var maVariable`
+* affectation de variable : `:=`
+ 
+  _Exemple :_ `var nom := "Toto"`
+
+* Comparaison de contenu de variables : `=` 
+
+  _Exemple :_  
+
+```
+     if age = 18 : 
+         displayNewMessageIn("Vous êtes maintenant majeur !","#zoneDialogue")
+```
+
+
+
