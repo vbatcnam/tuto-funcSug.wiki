@@ -1,7 +1,7 @@
 [Accueil](https://github.com/vbatcnam/tuto-funcSug/wiki)
 
 * Tutoriels
-	- [Introduction](_Tuto)
+	- [Introduction](https://github.com/vbatcnam/tuto-funcSug/wiki/Introduction)
 	- [Tester son code](https://github.com/vbatcnam/tuto-funcSug/wiki/Tester-son-code)
 	- Hello World
 
