@@ -2,7 +2,7 @@
 
 * Tutoriels
 	- [Introduction](_Tuto)
-	- https://github.com/vbatcnam/tuto-funcSug/wiki/Tester-son-code[Tester son code](_Tester-son-code)
+	- [Tester son code](_Tester-son-code)
 	- Hello World
 
 * Manuel d'utilisation
