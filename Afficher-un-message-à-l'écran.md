@@ -16,7 +16,12 @@
 
 Pour pourvoir choisr son nouvel élément d'affichage, il y a la syntaxe  
 
-`displayNewElementIn('yourMessage', theEnclosingElement, typeOfNewElement, doesItScrollIntoView) `
+`displayNewElementIn('message', eltEnglobant, nouvelElt, doesItScrollIntoView) `
+
+	Exemple:<br>
+	`displayNewElementIn('coucou', '#zoneDialogue', 'h1', true) `
+
+
 
 
 ## Pour remplacer le contenu d'un élément 
