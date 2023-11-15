@@ -1,1 +1,2 @@
-var maVariable
+Pour déclarer une variable :
+`var maVariable`
