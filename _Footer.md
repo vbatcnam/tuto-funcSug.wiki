@@ -1,1 +1,1 @@
-FuncSug
+Wiki FuncSug
