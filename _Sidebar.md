@@ -3,3 +3,5 @@
 * Tutoriels
 	- [Introduction](_Tuto)
 	- Hello World
+
+* Manuel d'utilisation
