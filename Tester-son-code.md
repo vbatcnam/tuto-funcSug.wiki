@@ -1,6 +1,6 @@
-Pour tester son code sans serveur, voici un petit outil qui permet d'ouvrir un serveur local. Pour cela mettez le fichier "http server.bat" dans votre dossier du programme
+Pour tester votre code sans serveur, voici un petit outil qui permet d'ouvrir un serveur local. 
 
-[Pour activer le serveur](https://github.com/vbatcnam/tuto-funcSug)
+Pour cela allez dans [tuto FuncSug](https://github.com/vbatcnam/tuto-funcSug), copier le fichier "http server.bat" dans votre dossier du programme.
 
 Une fois que vous avez double cliqué sur ce fichier, un serveur local va s'ouvrir.
 
