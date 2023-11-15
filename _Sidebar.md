@@ -3,7 +3,7 @@
 * Tutoriels
 	- [Introduction](https://github.com/vbatcnam/tuto-funcSug/wiki/Introduction)
 	- [Tester son code](https://github.com/vbatcnam/tuto-funcSug/wiki/Tester-son-code)
-	- Hello World
+	- [Hello World](https://github.com/vbatcnam/tuto-funcSug/wiki/Hello-word)
 
 * Manuel d'utilisation
 	- [Déclarer une variable](https://github.com/vbatcnam/tuto-funcSug/wiki/D%C3%A9claration-de-variable)
