@@ -1,0 +1,26 @@
+Pour tester son code sans serveur, voici un petit outil qui permet d'ouvrir un serveur local. Pour cela mettez ce fichier dans votre dossier du programme
+
+[Pour activer le serveur](https://github.com/vbatcnam/tuto-funcSug)
+
+Une fois que vous avez double cliqué sur ce fichier, un serveur local va s'ouvrir.
+
+Ouvrez votre navigateur et taper l'adresse de votre serveur local : 
+
+`http://127.0.0.1:8000/index.html` 
+
+
+***
+
+Pour activer votre serveur local sans mon fichier, vous pouvez faire ainsi : 
+
+
+* Sous Windows : Ouvrir une ligne de commande et taper 
+```
+cd hereTypeThePathTohelloWorldProgramDirectory
+py -m http.server 8000 --bind 127.0.0.1
+```
+* Sous linux
+```
+cd hereTypeThePathTohelloWorldProgramDirectory
+python3 -m http.server 8000 --bind 127.0.0.1
+```
