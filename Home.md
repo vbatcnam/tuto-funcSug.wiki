@@ -16,5 +16,5 @@ La syntaxe de FuncSug est proche de celle de Python à quelques différences pr�
          displayNewMessageIn("Vous êtes maintenant majeur !","#zoneDialogue")
 ```
 
-
+Il y a aussi un tuto pour apprendre à programmer avec FuncSug.
 
