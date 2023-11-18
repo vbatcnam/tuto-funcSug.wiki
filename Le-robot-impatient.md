@@ -17,7 +17,8 @@ Au même instant, deux choix s'offrent à lui :
 - Répondre à l'utilisateur qui a répondu dans les temps
 - Partir au bout du temps imparti.
 
-Réflexion en cours...Je ne suis pas sûre de ce que j'avance.
+⚠️ _Réflexion en cours...Je ne suis pas sûre de ce que j'avance._
+
 Donc 
 en parallèle 
    Lire la réponse
