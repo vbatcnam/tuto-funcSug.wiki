@@ -19,5 +19,5 @@ Pour vos essais, vous pouvez utiliser le style CSS par défaut
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/cl4cnam/funcSug@b3f8fb8eafcc4dac5a72d87018c743db42437226/lib.css">
 ```
 
-
+{Un exemple avec ma page HelloWord.html](https://github.com/vbatcnam/tuto-funcSug/blob/main/helloWorld/helloWorld.html)
 
