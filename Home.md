@@ -1,4 +1,4 @@
-Bienvenue dans le wiki de FuncSug pour en connaitre la syntaxe !
+Bienvenue dans le wiki de FuncSug !
 
 La syntaxe de FuncSug est proche de celle de Python à quelques différences près : 
 
@@ -16,6 +16,6 @@ La syntaxe de FuncSug est proche de celle de Python à quelques différences pr�
          displayNewMessageIn("Vous êtes maintenant majeur !","#zoneDialogue")
 ```
 
-Il y a aussi un tuto pour apprendre à programmer avec FuncSug.
+Il y a aussi un [tuto](https://github.com/vbatcnam/tuto-funcSug/wiki/Introduction) pour apprendre à programmer avec FuncSug.
 
 Vous trouverez une version plus complète (en anglais) du [wiki](https://github.com/cl4cnam/funcSug/wiki) sur le site du développeur.
