@@ -17,7 +17,7 @@ Au même instant, deux choix s'offrent à lui :
 - Répondre à l'utilisateur qui a répondu dans les temps
 - Partir au bout du temps imparti.
 
-⚠️ _Réflexion en cours...Je ne suis pas sûre de ce que j'avance._
+⚠️ _Réflexion en cours...Je ne suis pas sûre de ce que j'avance. Je me base sur ce que je comprend du [tuto du développeur du langage](https://github.com/cl4cnam/funcSug/wiki/Hello-You-with-emergency)_
 
 Donc 
 en parallèle 
