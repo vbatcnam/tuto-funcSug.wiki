@@ -7,4 +7,5 @@
 	- [Déclarer une variable](https://github.com/vbatcnam/tuto-funcSug/wiki/D%C3%A9claration-de-variable)
 	- [Affectation de variable](https://github.com/vbatcnam/tuto-funcSug/wiki/Affectation-de-variable-:=)
 	- [Afficher un message à l'écran](https://github.com/vbatcnam/tuto-funcSug/wiki/Afficher-un-message-%C3%A0-l'%C3%A9cran)
+	- [Récupérer une entrée utilisateur (input)](https://github.com/vbatcnam/tuto-funcSug/wiki/R%C3%A9cup%C3%A9rer-une-entr%C3%A9e-utilisateur-(input))
 	- [Définir une fonction](https://github.com/vbatcnam/tuto-funcSug/wiki/D%C3%A9finir-une-fonction)
