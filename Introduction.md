@@ -21,3 +21,6 @@ Pour vos essais, vous pouvez utiliser le style CSS par défaut
 
 [Un exemple avec ma page HelloWord.html](https://github.com/vbatcnam/tuto-funcSug/blob/main/helloWorld/helloWorld.html)
 
+***
+
+⏭️ Chapitre suivant : [Tester son code](https://github.com/vbatcnam/tuto-funcSug/wiki/Tester-son-code)
