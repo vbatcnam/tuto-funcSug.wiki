@@ -40,6 +40,13 @@ En lisant le code ci dessus, on peut comprendre que c'est soit l'un soit l'autre
 
 Deux chemins s'offrent à nous et on ne peut pas les prendre en parallèle alors qu'on s'attend, dans le parallélisme à programmer  deux branches parallèles, deux actions qui se passent en même temps.
 
+```
+parallel ||
+	block1
+||
+	block2
+```
+
 Par exemple :<br>
 pendant que la pluie tombe <br>
 ||<br>
