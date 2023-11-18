@@ -12,3 +12,26 @@ Le robot pose sa question :
 
 puis il attend 5 secondes et s'en va.<br>
 Pendant ces 5 secondes, l'utilisateur peut répondre... ou pas...
+
+Au même instant, deux choix s'offrent à lui :
+- Répondre à l'utilisateur qui a répondu dans les temps
+- Partir au bout du temps imparti.
+
+Réflexion en cours...Je ne suis pas sûre de ce que j'avance.
+Donc 
+en parallèle 
+   Lire la réponse
+   répondre
+et 
+  attendre la réponse
+  partir
+
+Dans le langage FunSug, cela se traduit par :
+```
+parallel exitAfter 1 finished ||
+	var theName := awaitHumanText()
+	displayNewMessage('Hello, ' + theName + '!')
+||
+	waitSeconds(5)
+	displayNewMessage('Oops, I have an emergency! Bye!')
+```
