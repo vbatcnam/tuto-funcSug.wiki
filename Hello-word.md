@@ -14,3 +14,7 @@ Ouvrez votre "index.html" dans un navigateur, vous devriez obtenir quelque chose
 
 ![image](https://github.com/vbatcnam/tuto-funcSug/assets/40175721/0dcc33d8-8ebd-4571-9135-a8e66e75051a)
 
+
+***
+
+⏭️ Chapitre suivant : [Comment tu t'appelles ?](https://github.com/vbatcnam/tuto-funcSug/wiki/Comment-tu-t'appelles-%3F)
