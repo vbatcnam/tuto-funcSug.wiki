@@ -6,3 +6,9 @@ Dans le tuto précédent, l'utilisateur avait tout son temps pour renseigner son
 
 Maintenant nous allons voir comme programmer un robot impatient qui n'attend qu'un temps limité pour la réponse avant d'agir. 
 
+Le robot pose sa question :
+
+`displayNewMessage('Comment tu t'appelle ?')` 
+
+puis il attend 5 secondes et s'en va.<br>
+En parallèle, l'utilisateur peut répondre... ou pas...
