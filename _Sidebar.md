@@ -3,6 +3,7 @@
 	1. [Introduction](https://github.com/vbatcnam/tuto-funcSug/wiki/Introduction)
 	1. [Tester son code](https://github.com/vbatcnam/tuto-funcSug/wiki/Tester-son-code)
 	1. [Hello World](https://github.com/vbatcnam/tuto-funcSug/wiki/Hello-word)
+	1. [Comment tu t'appelles ?](https://github.com/vbatcnam/tuto-funcSug/wiki/Comment-tu-t'appelles-%3F)
 * Manuel d'utilisation
 	- [Déclarer une variable](https://github.com/vbatcnam/tuto-funcSug/wiki/D%C3%A9claration-de-variable)
 	- [Affectation de variable](https://github.com/vbatcnam/tuto-funcSug/wiki/Affectation-de-variable-:=)
