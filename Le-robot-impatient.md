@@ -35,3 +35,7 @@ parallel exitAfter 1 finished ||
 	waitSeconds(5)
 	displayNewMessage('Oops, I have an emergency! Bye!')
 ```
+
+En lisant le code ci dessus, on peut comprendre que c'est soit l'un soit l'autre et que `||` signifie `or` et provoquer une confusion dans notre esprit.
+
+Deux chemins s'offrent à nous et on ne peut pas les prendre en parallèle. 
