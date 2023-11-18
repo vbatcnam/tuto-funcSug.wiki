@@ -38,4 +38,9 @@ parallel exitAfter 1 finished ||
 
 En lisant le code ci dessus, on peut comprendre que c'est soit l'un soit l'autre et que `||` signifie `or` et provoquer une confusion dans notre esprit.
 
-Deux chemins s'offrent à nous et on ne peut pas les prendre en parallèle. 
+Deux chemins s'offrent à nous et on ne peut pas les prendre en parallèle alors qu'on s'attend, dans le parallélisme à programmer  deux branches parallèles, deux actions qui se passent en même temps.
+
+Par exemple :<br>
+pendant que la pluie tombe <br>
+||<br>
+L'orage gronde<br>
