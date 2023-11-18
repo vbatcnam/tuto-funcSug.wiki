@@ -24,3 +24,6 @@ py -m http.server 8000 --bind 127.0.0.1
 cd hereTypeThePathTohelloWorldProgramDirectory
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
+
+***
+⏭️  Chapitre suivant : [Hello word](https://github.com/vbatcnam/tuto-funcSug/wiki/Hello-word)
