@@ -19,6 +19,6 @@ Le manuel d'utilisation vous explique en détail cette syntaxe.
 
 ***
  
-Il y a aussi un [tuto](https://github.com/vbatcnam/tuto-funcSug/wiki/Introduction) pour apprendre à programmer avec FuncSug.
+Il y a aussi un [tuto](https://funcsug.prefasite.fr/fr/tuto/#supportWeb) pour apprendre à programmer avec FuncSug.
 
 Vous trouverez une version plus complète (en anglais) du [wiki](https://github.com/cl4cnam/funcSug/wiki) sur le site du développeur.
